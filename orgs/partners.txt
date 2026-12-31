@@ -1,7 +1,4 @@
 partner list
-<<<<<<< HEAD
 SalesInc
-=======
-
->>>>>>> 11fb7cb (F: both all.csv and partners.txt edited)
 TheStartup
+ClosedML
